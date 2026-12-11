@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { searchCars, viewAllCars } from '../Redux/api/userApi';
+import { searchCars, viewAllCars } from '../Redux/Api/userApi';
 import toast from 'react-hot-toast';
 import { ArrowRight, ArrowUpRight, Award, CalendarDays, CarFront, CheckCircle2, ChevronRight, CircleDollarSign, Clock3, Fuel, Gauge, Headphones, KeyRound, MapPin, Search, ShieldCheck, SlidersHorizontal, Sparkle, Sparkles, Star, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';

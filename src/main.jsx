@@ -6,7 +6,7 @@ import { BrowserRouter } from "react-router-dom";
 import { Toaster } from "react-hot-toast";
 import App from "./App.jsx";
 import "./index.css";
-import store from "./redux/store.js";
+import store from "./Redux/Store.js";
 
 createRoot(document.getElementById("root")).render(
     <StrictMode>

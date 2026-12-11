@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import toast from 'react-hot-toast';
 import { useDispatch, useSelector } from 'react-redux'
 import { Link, useNavigate } from 'react-router-dom';
-import { forgotPassword } from '../Redux/api/userApi';
+import { forgotPassword } from '../Redux/Api/userApi';
 import { ArrowLeft, ArrowRight, LoaderCircle, LockKeyhole, Mail } from 'lucide-react';
 
 const Forgotpassword = () => {

@@ -14,7 +14,7 @@ import {
     Clock,
     AlertCircle,
 } from "lucide-react";
-import { deleteAllNotifications, deleteNotification, getUnreadNotificationCount, markAllNotificationsAsRead, markNotificationAsRead, viewMyNotifications } from "../redux/api/userApi";
+import { deleteAllNotifications, deleteNotification, getUnreadNotificationCount, markAllNotificationsAsRead, markNotificationAsRead, viewMyNotifications } from "../Redux/Api/userApi";
 
 
 const Notifications = () => {

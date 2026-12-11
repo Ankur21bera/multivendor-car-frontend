@@ -16,7 +16,7 @@ import {
 import {
     verifyOtp,
     resendOtp,
-} from "../redux/api/userApi";
+} from "../Redux/Api/userApi";
 
 const Verifyotp = () => {
     const dispatch = useDispatch();

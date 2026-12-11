@@ -23,7 +23,7 @@ import { useDispatch, useSelector } from "react-redux";
 import toast from "react-hot-toast";
 
 import { logout } from "../../Redux/Slice/Userslice";
-import { getUserProfile } from "../../Redux/api/userApi";
+import { getUserProfile } from "../../Redux/Api/userApi";
 
 const Navbar = () => {
 

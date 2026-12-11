@@ -1,6 +1,6 @@
 
 import { createSlice } from "@reduxjs/toolkit";
-import * as userThunks from "../api/userApi";
+import * as userThunks from "../Api/userApi";
 
 const initialState = {
     token: sessionStorage.getItem("userToken") || null,

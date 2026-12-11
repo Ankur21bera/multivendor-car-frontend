@@ -35,7 +35,7 @@ import {
     removeFromWishlist,
     viewMyWishlist,
     viewCarReviews,
-} from "../redux/api/userApi";
+} from "../Redux/Api/userApi";
 
 /* -----------------------------------------
    HELPERS

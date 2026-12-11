@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import toast from 'react-hot-toast';
 import { useDispatch, useSelector } from 'react-redux'
 import { Link, useNavigate } from 'react-router-dom';
-import { loginUser } from '../Redux/api/userApi';
+import { loginUser } from '../Redux/Api/userApi';
 import { setCredentials } from '../Redux/Slice/Userslice';
 import { ArrowRight, CarFront, Eye, EyeOff, LockKeyhole, Mail, ShieldCheck } from 'lucide-react';
 

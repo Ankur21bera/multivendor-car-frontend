@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import toast from "react-hot-toast";
 
-import { getMyPayments } from "../Redux/api/userApi";
+import { getMyPayments } from "../Redux/Api/userApi";
 
 const MyPayments = () => {
     const dispatch = useDispatch();
